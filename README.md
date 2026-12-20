@@ -8,7 +8,7 @@
 
 [![Go 1.25+](https://img.shields.io/badge/Go-1.25%2B-177d73.svg)](#运行示例)
 [![CI](https://github.com/shanghe000/domain-grove/actions/workflows/quality.yml/badge.svg?branch=main&event=push)](https://github.com/shanghe000/domain-grove/actions/workflows/quality.yml)
-[![MIT 许可](https://img.shields.io/badge/License-MIT-177d73.svg)](LICENSE)
+[![MITNC-1.0 许可](https://img.shields.io/badge/License-MITNC--1.0-177d73.svg)](LICENSE)
 
 <img src="docs/media/index-layers.png" alt="知域工作台的三维索引，展示次日回访率、关联概念与资料出处" width="100%">
 
@@ -99,4 +99,4 @@ npm test --prefix web
 npm run build --prefix web
 ```
 
-[贡献指南](CONTRIBUTING.md) · [问题反馈](https://github.com/shanghe000/domain-grove/issues) · [安全报告](SECURITY.md) · [MIT 许可](LICENSE) · [第三方许可](THIRD_PARTY.md)
+[贡献指南](CONTRIBUTING.md) · [问题反馈](https://github.com/shanghe000/domain-grove/issues) · [安全报告](SECURITY.md) · [MITNC-1.0 许可](LICENSE) · [第三方许可](THIRD_PARTY.md)

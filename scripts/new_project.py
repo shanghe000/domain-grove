@@ -39,7 +39,7 @@ def project_readme(name, description, owner):
 
 ## 许可证
 
-[MIT License](LICENSE)。保留模板许可，并为新增代码补充适用的版权声明。
+模板采用 [MITNC-1.0](LICENSE)。分发时请保留许可声明和第 2 条的限制，并为新增代码补充适用的版权声明。
 '''
 
 
