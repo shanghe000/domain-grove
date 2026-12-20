@@ -8,7 +8,7 @@
 
 [![Go 1.25+](https://img.shields.io/badge/Go-1.25%2B-177d73.svg)](#quick-start)
 [![CI](https://github.com/shanghe000/domain-grove/actions/workflows/quality.yml/badge.svg?branch=main&event=push)](https://github.com/shanghe000/domain-grove/actions/workflows/quality.yml)
-[![MIT license](https://img.shields.io/badge/License-MIT-177d73.svg)](LICENSE)
+[![MITNC-1.0 license](https://img.shields.io/badge/License-MITNC--1.0-177d73.svg)](LICENSE)
 
 <img src="docs/media/index-layers.png" alt="Domain Grove's 3D index showing next-day return rate, related concepts, and linked evidence" width="100%">
 
@@ -99,4 +99,4 @@ npm test --prefix web
 npm run build --prefix web
 ```
 
-[Contributing](CONTRIBUTING.md) · [Issues](https://github.com/shanghe000/domain-grove/issues) · [Security](SECURITY.md) · [MIT license](LICENSE) · [Third-party licenses](THIRD_PARTY.md)
+[Contributing](CONTRIBUTING.md) · [Issues](https://github.com/shanghe000/domain-grove/issues) · [Security](SECURITY.md) · [MITNC-1.0 license](LICENSE) · [Third-party licenses](THIRD_PARTY.md)
